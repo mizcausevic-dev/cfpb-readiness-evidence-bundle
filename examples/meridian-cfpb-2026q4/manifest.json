@@ -1,0 +1,48 @@
+{
+  "evidence_bundle_version": "0.1",
+  "bundle": {
+    "id": "meridian-cfpb-2026q4",
+    "subject": "Meridian Financial — 2026 Q4 CFPB + banking-supervisor AI readiness package",
+    "purpose": "cfpb-examination-readiness",
+    "created_at": "2026-12-15T16:00:00Z",
+    "creator": "compliance-officer@meridianfinancial.example",
+    "expires_at": "2027-12-15T00:00:00Z",
+    "labels": {
+      "profile": "cfpb-readiness-v0.1",
+      "period": "2026-Q4",
+      "in-scope-ai-systems": ["VendorF CreditMind v4.x", "Meridian internal FraudShield v6.2", "VendorG AMLSentry v2.x"],
+      "section-1071-applicable": "true",
+      "section-1033-applicable": "phased-in-per-final-rule-effective-2026"
+    }
+  },
+  "items": [
+    {"id": "mrm-policy",                    "path": "content/mrm-policy.pdf",                    "media_type": "application/pdf",  "sha256": "f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1", "size_bytes": 245760, "labels": {"control_family": "model-risk-management", "control_spec": "mrm-policy-document"}},
+    {"id": "creditmind-validation",          "path": "content/creditmind-validation-2026.pdf",    "media_type": "application/pdf",  "sha256": "f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2", "size_bytes": 614400, "labels": {"control_family": "model-risk-management", "control_spec": "per-model-validation-report", "in-scope-ai-system": "VendorF CreditMind v4.x"}},
+    {"id": "ecoa-recordkeeping-log",         "path": "content/ecoa-recordkeeping-log-2026q4.ndjson","media_type": "application/x-ndjson","sha256": "f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3", "size_bytes": 819200, "labels": {"control_family": "ecoa-reg-b-fairness", "control_spec": "ecoa-25-month-recordkeeping-log"}},
+    {"id": "fcra-permissible-purpose-certs", "path": "content/fcra-permissible-purpose-certifications-2026.pdf","media_type": "application/pdf","sha256": "f4f4f4f4f4f4f4f4f4f4f4f4f4f4f4f4f4f4f4f4f4f4f4f4f4f4f4f4f4f4f4f4", "size_bytes": 81920, "labels": {"control_family": "fcra-reg-v-credit-bureau-handling", "control_spec": "fcra-permissible-purpose-certifications"}},
+    {"id": "glba-wisp",                      "path": "content/glba-wisp-2026.pdf",                "media_type": "application/pdf",  "sha256": "f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5", "size_bytes": 204800, "labels": {"control_family": "glba-safeguards", "control_spec": "glba-wisp-document"}},
+    {"id": "bsa-aml-policy",                 "path": "content/bsa-aml-policy-2026.pdf",           "media_type": "application/pdf",  "sha256": "f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6", "size_bytes": 163840, "labels": {"control_family": "bsa-aml", "control_spec": "bsa-aml-policy-document"}},
+    {"id": "amlsentry-ai-augmentation",      "path": "content/amlsentry-ai-augmentation-attestation.pdf","media_type": "application/pdf","sha256": "f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7", "size_bytes": 49152, "labels": {"control_family": "bsa-aml", "control_spec": "ai-augmentation-governance-attestation", "in-scope-ai-system": "VendorG AMLSentry v2.x"}},
+    {"id": "section-1071-lar",                "path": "content/section-1071-lar-2026.csv",         "media_type": "text/csv",          "sha256": "f8f8f8f8f8f8f8f8f8f8f8f8f8f8f8f8f8f8f8f8f8f8f8f8f8f8f8f8f8f8f8f8", "size_bytes": 245760, "labels": {"control_family": "section-1071-small-business", "control_spec": "section-1071-lar-snapshot"}},
+    {"id": "section-1071-firewall",          "path": "content/section-1071-firewall-attestation.pdf","media_type": "application/pdf","sha256": "f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9", "size_bytes": 32768, "labels": {"control_family": "section-1071-small-business", "control_spec": "section-1071-firewall-attestation"}},
+    {"id": "udaap-complaint-trend",          "path": "content/udaap-complaint-trend-2026q4.pdf",   "media_type": "application/pdf",  "sha256": "fafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafa", "size_bytes": 65536, "labels": {"control_family": "cfpb-udaap", "control_spec": "complaint-trend-analysis"}},
+    {"id": "audit-stream-extract",            "path": "content/audit-stream-extract-2026q4.ndjson","media_type": "application/x-ndjson","sha256": "fbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfb", "size_bytes": 1228800, "labels": {"control_family": "ecoa-reg-b-fairness", "control_spec": "audit-stream-extract"}}
+  ],
+  "relationships": [
+    {"from": "creditmind-validation", "kind": "evidences",  "to": "mrm-policy"},
+    {"from": "amlsentry-ai-augmentation", "kind": "evidences",  "to": "bsa-aml-policy"},
+    {"from": "audit-stream-extract", "kind": "evidences",  "to": "ecoa-recordkeeping-log"},
+    {"from": "section-1071-lar",     "kind": "evidences",  "to": "section-1071-firewall"}
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "signer_key_uri": "https://meridianfinancial.example/.well-known/keys/cfpb-readiness-signer.json#k-2026q4",
+    "signature_b64": "ILLUSTRATIVE_PLACEHOLDER_SIGNATURE_FOR_PROFILE_DOCUMENTATION_PURPOSES_ONLY"
+  },
+  "audit_stream_emission": {
+    "emitted_to": "https://meridianfinancial.example/.well-known/audit-stream/cfpb-readiness/meridian-cfpb-2026q4.json",
+    "events": [
+      {"kind": "cfpb_readiness.bundle_published", "emitted_at": "2026-12-15T16:00:00Z"}
+    ]
+  }
+}

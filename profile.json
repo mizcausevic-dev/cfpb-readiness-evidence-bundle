@@ -1,0 +1,142 @@
+{
+  "evidence_bundle_profile_version": "0.1",
+  "profile_id": "cfpb-readiness-v0.1",
+  "title": "CFPB + Banking-Supervisor AI Readiness Evidence Bundle",
+  "purpose": "Profile of the Evidence Bundle spec scoped to evidence an institution's program toward CFPB AI bulletin (2023), CFPB Section 1071 small business lending, CFPB Section 1033 financial data rights, CFPB UDAAP, OCC/FRB/FDIC joint statement on use of AI (2023), OCC Bulletin 2011-12 model-risk-management, FRB SR 11-7, ECOA Reg B (12 CFR Part 1002), FCRA Reg V (12 CFR Part 1022), GLBA Safeguards (16 CFR Part 314), and BSA/AML (31 CFR Part 1010). NOT compliance attestation.",
+  "applies_to": [
+    "state-chartered-bank",
+    "national-bank",
+    "state-credit-union",
+    "federal-credit-union",
+    "consumer-finance-company",
+    "neobank-via-sponsor-bank",
+    "fintech-bsa-program",
+    "money-transmitter",
+    "earned-wage-access-provider",
+    "buy-now-pay-later-provider"
+  ],
+  "obligation_families": [
+    {
+      "code": "model-risk-management",
+      "title": "Model Risk Management Framework",
+      "citation": "OCC Bulletin 2011-12 + FRB SR 11-7 + OCC/FRB/FDIC joint AI statement (2023)",
+      "summary": "Written MRM policy, per-model risk tier classification, validation evidence, ongoing monitoring, change management, governance.",
+      "required_evidence_kinds": [
+        "mrm-policy-document",
+        "per-model-risk-tier-classification",
+        "per-model-validation-report",
+        "per-model-ongoing-monitoring-report",
+        "per-model-change-management-record",
+        "mrm-governance-committee-minutes"
+      ]
+    },
+    {
+      "code": "ecoa-reg-b-fairness",
+      "title": "ECOA Reg B Fair Lending Framework",
+      "citation": "ECOA 15 USC §1691 + Reg B 12 CFR Part 1002",
+      "summary": "Notice + reason-code recordkeeping + 25-month record retention + fair-lending self-testing.",
+      "required_evidence_kinds": [
+        "ecoa-notice-templates",
+        "ecoa-reason-code-dictionary",
+        "ecoa-25-month-recordkeeping-log",
+        "fair-lending-self-test-results"
+      ]
+    },
+    {
+      "code": "fcra-reg-v-credit-bureau-handling",
+      "title": "FCRA Reg V Credit Bureau Handling",
+      "citation": "FCRA 15 USC §1681 + Reg V 12 CFR Part 1022",
+      "summary": "Permissible-purpose certification, consumer-dispute pathway, risk-based-pricing + §615 adverse-action notices, accuracy + integrity policies.",
+      "required_evidence_kinds": [
+        "fcra-permissible-purpose-certifications",
+        "fcra-consumer-dispute-pathway-documentation",
+        "fcra-section-615-notice-templates",
+        "fcra-accuracy-and-integrity-policy"
+      ]
+    },
+    {
+      "code": "glba-safeguards",
+      "title": "GLBA Safeguards Rule",
+      "citation": "GLBA 16 CFR Part 314 + 12 CFR Part 1016",
+      "summary": "Written information security program, designated qualified individual, third-party service-provider oversight, incident response.",
+      "required_evidence_kinds": [
+        "glba-wisp-document",
+        "glba-qualified-individual-designation",
+        "glba-third-party-service-provider-list",
+        "glba-incident-response-plan",
+        "glba-annual-report-to-board"
+      ]
+    },
+    {
+      "code": "bsa-aml",
+      "title": "BSA/AML Program",
+      "citation": "BSA 31 USC §5311 + 31 CFR Part 1010 + FinCEN guidance",
+      "summary": "BSA/AML policy, KYC program, SAR + CTR filing process, OFAC screening, AI-augmentation governance.",
+      "required_evidence_kinds": [
+        "bsa-aml-policy-document",
+        "kyc-procedures-document",
+        "sar-filing-process-documentation",
+        "ofac-screening-evidence",
+        "ai-augmentation-governance-attestation"
+      ]
+    },
+    {
+      "code": "section-1071-small-business",
+      "title": "CFPB Section 1071 Small Business Lending Data Collection",
+      "citation": "12 CFR Part 1002 Subpart B (Section 1071 implementation)",
+      "summary": "Small business loan-application register (LAR), demographic data collection (race / ethnicity / sex / minority-owned + women-owned + LGBTQI+-owned business status), submission to CFPB, firewall between demographic collection + credit decision.",
+      "required_evidence_kinds": [
+        "section-1071-lar-snapshot",
+        "section-1071-firewall-attestation",
+        "section-1071-annual-submission-receipt",
+        "section-1071-edit-error-report"
+      ]
+    },
+    {
+      "code": "section-1033-financial-data-rights",
+      "title": "CFPB Section 1033 Financial Data Rights",
+      "citation": "12 CFR Part 1033 (proposed / finalized)",
+      "summary": "Consumer financial data portability, authorized third-party access, data minimization, secure interfaces.",
+      "required_evidence_kinds": [
+        "section-1033-authorized-third-party-list",
+        "section-1033-consumer-data-portability-pathway-documentation",
+        "section-1033-data-minimization-attestation"
+      ],
+      "conditional": "Applicable per Section 1033 final-rule effective-date phase-in schedule"
+    },
+    {
+      "code": "cfpb-udaap",
+      "title": "CFPB UDAAP",
+      "citation": "12 CFR Part 1031 + CFPB UDAAP examination manual + 2023 AI bulletin",
+      "summary": "Unfair / deceptive / abusive acts or practices prevention, complaint-handling, AI-specific dark-pattern monitoring.",
+      "required_evidence_kinds": [
+        "udaap-policy-document",
+        "complaint-handling-procedure",
+        "complaint-trend-analysis",
+        "ai-dark-pattern-monitoring-evidence"
+      ]
+    }
+  ],
+  "decision_document_requirements": {
+    "required_when_gap_present": true
+  },
+  "freshness_windows": {
+    "mrm_validation": "P365D",
+    "mrm_ongoing_monitoring": "P90D",
+    "ecoa_recordkeeping": "P760D (25-month minimum per §1002.12)",
+    "fcra_accuracy_integrity_review": "P365D",
+    "glba_annual_report": "P365D",
+    "bsa_aml_independent_test": "P365D",
+    "section_1071_annual_submission": "P365D",
+    "udaap_complaint_trend_analysis": "P90D"
+  },
+  "audit_stream_emission_conventions": {
+    "bundle_published_event_kind": "cfpb_readiness.bundle_published",
+    "gap_detected_event_kind": "cfpb_readiness.gap_detected",
+    "remediation_committed_event_kind": "cfpb_readiness.remediation_committed"
+  },
+  "signature": {
+    "required": true,
+    "algorithm": "ed25519"
+  }
+}
